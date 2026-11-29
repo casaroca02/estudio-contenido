@@ -492,7 +492,7 @@ function motionBody(m, e, H) {
       <div class="a-up" style="animation-delay:.25s;position:absolute;left:60px;right:60px;top:${ft}px;height:${fh}px;border-radius:44px;overflow:hidden;box-shadow:0 30px 70px rgba(15,13,12,.25)">
         <div class="a-zoom" style="position:absolute;inset:0;background:url(${fileUrl(m, e.imagen)}) center/cover;${e.foco ? 'background-position:' + e.foco + ';' : ''}filter:brightness(1.1) contrast(1.06) saturate(1.15)"></div>
         <div style="position:absolute;inset:0">${pins}</div>
-        <div class="chipreal a-fade" style="animation-delay:.6s;top:28px;right:28px">${camSvg}FOTO REAL</div></div>
+        ${e.foto_real === false ? '' : `<div class="chipreal a-fade" style="animation-delay:.6s;top:28px;right:28px">${camSvg}FOTO REAL</div>`}</div>
       ${e.texto ? `<p class="a-up" style="position:absolute;left:84px;right:84px;top:${ft + fh + 50}px;animation-delay:${(1.2 + (e.puntos || []).length * 0.55).toFixed(2)}s;font:700 44px/1.25 'Inter Tight'">${rich(e.texto)}</p>` : ''}`;
   } else if (e.modo === 'personaje') {
     const r = personajeBody(m, e, H, 0);

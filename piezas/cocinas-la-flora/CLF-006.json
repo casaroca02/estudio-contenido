@@ -1,6 +1,12 @@
 {"marca":"cocinas-la-flora","codigo":"CLF-006","tipo":"reel",
  "escenas":[
-  {"titulo":"¿Vendes postres desde *casa*?","texto":"Tu cocina propia en el norte de Cali","imagen":"assets/img/emplatado.webp","segundos":3.5},
-  {"titulo":"Produce más sin invadir la cocina de tu familia","barra":true,"imagen":"assets/stock/cocina-profesional/pixabay-2616326.jpg","segundos":3.5,"fs":96},
-  {"titulo":"Desde *$1,3 M* al mes","texto":"Solo el espacio · contrato desde 6 meses","imagen":"assets/img/wok.webp","segundos":3.5}
- ]}
+  {"modo":"kinetic","titulo":"¿Vendes *postres* desde casa?","texto":"Esto es para ti","segundos":3.0,"fs":140,"fondo":"claro","top":640},
+  {"modo":"foto","titulo":"Los pedidos *crecen*","imagen":"assets/stock/postres/pixabay-4059154.jpg","texto":"Y la cocina de la casa se queda corta.","segundos":3.4,"foto_real":false},
+  {"modo":"foto","titulo":"Produce con *orden*","imagen":"assets/stock/postres/pixabay-4736398.jpg","texto":"Sin invadir el espacio de tu familia.","segundos":3.2,"foto_real":false},
+  {"modo":"contador","antes":"Tu cocina privada desde","valor":1.3,"prefijo":"$","sufijo":" M","titulo":"al mes · solo el *espacio*","texto":"Servicios cerca de $350.000","segundos":3.6,"mini":"assets/reales/modulo_cocina_frente.jpg","mini_top":1080,"mini_alto":600,"mini_delay":1.6},
+  {"modo":"checklist","titulo":"A tu *medida*","items":["2 o más puntos de gas: nos ajustamos a tu necesidad","Contrato desde 6 meses","Arranque rápido, poco papeleo"],"segundos":3.6,"mini":"assets/reales/modulo_cocina_vertical.jpg","mini_top":1270,"mini_alto":470,"mini_delay":1.8},
+  {"modo":"personaje","personaje":"andres","pose":"libreta","titulo":"Escríbenos *COCINA*","texto":"Cocina oculta, apoyo visible","segundos":3.0}
+ ],
+ "cta_segundos":3.4,"musica":"Deep House Sunset","musica_inicio":94,
+ "voz":{"texto":"[warm, friendly] ¿Vendes postres desde casa? Cuando los pedidos crecen, tu cocina se queda corta. En La Flora tienes cocina privada desde un millón trescientos mil al mes, solo el espacio. Escríbenos COCINA.","voz":"femenina","voice_id":"irla3teuChAApguKnzms"}
+}
