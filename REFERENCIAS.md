@@ -91,12 +91,18 @@ Nuevas (22 nov 2026):
 - [x] «Antes de aceptar un pedido de 100 almuerzos, revisa esto» (detrás de cámaras de pedido grande: @afuegofood, Cali, 2,8 M, 10x) → ficha Idea.
 - Patrón nuevo: «Nos preguntaron…» en el segundo 0 (@cocinandoparavender, 1,9 M, 16x) confirma la idea 17.
 
+**Radar 30 nov 2026** (vidIQ, outliers IG y TikTok en español desde el 10 nov, 5 créditos):
+- [x] Idea 24 reforzada por @voltrasel (TikTok, «Food truck para emprendedores», 365 mil, 7,3x): producto en planos fijos + precio visible para emprendedores → ficha Idea «COCINA PRIVADA DESDE $1,3 M».
+- [x] Idea 26 → ficha Idea «Llega diciembre y en Colombia ya estamos pensando en…».
+- [x] Nueva: «¿Qué te da $1,3 M al mes en La Flora?» (patrón presupuesto + qué te da: @luisa.pinor, Cali, «¿Qué comprar con $50.000 en…?», 95 mil, 29,4x) → ficha Idea (carrusel).
+- Señal: @elempanadologo (TikTok, Cali, 185 mil) vuelve a abrir con el plano de una «cocina escondida» en un edificio: el formato descubrimiento sigue vivo (ficha del 26 nov).
+
 Nuevas (29 nov 2026):
 
 23. **«Nos cortaron el gas con 100 pedidos pendientes»** (anécdota dramatizada con personajes) → la emprendedora cuenta el susto en su casa; Chef Andrés responde con la cocina privada y «2 o más puntos de gas, agua y electricidad: nos ajustamos a tu necesidad». No prometer que el servicio nunca falla. Ref.: @encubiertos1, «Cuando crees que ya nada puede salir mal… ¡te cortan el gas con 100 pedidos pendientes!» (10,9 mil).
-24. **Precio en mayúsculas en el segundo 0:** «COCINA PRIVADA DESDE $1,3 M» sobre una foto real luminosa, luego qué incluye cada modalidad. Ref.: @chefraulparrape, «CHEF PRIVADO DESDE $60.000 😱» (74 mil, 30,7 veces su mediana).
+24. [x] **Precio en mayúsculas en el segundo 0:** «COCINA PRIVADA DESDE $1,3 M» sobre una foto real luminosa, luego qué incluye cada modalidad. Ref.: @chefraulparrape, «CHEF PRIVADO DESDE $60.000 😱» (74 mil, 30,7 veces su mediana). **Ficha Idea (Radar 30 nov).**
 25. **Filtro para reposteras de temporada:** «¿Tus postres de Navidad ya no caben en tu cocina?» → manos montando postres (stock) y luego la cocina industrial como solución. Ref.: @postres.vaso.exprees en TikTok, «¿Te imaginas convertir tu creatividad en un negocio desde casa?» (166,5 mil, 29,9 veces).
-26. **«Llega diciembre y en Colombia ya estamos pensando en…»** → frase cultural de temporada en texto sobre comida navideña (stock) y giro: «…y tú, en dónde vas a cocinar los pedidos». Ref.: @colombiaentuplato en TikTok, «Llega noviembre y nosotros en Colombia pensando en qué vamos a cenar» (390 mil, 80 veces). Solo música de `audio.musica_real`.
+26. [x] **«Llega diciembre y en Colombia ya estamos pensando en…»** → frase cultural de temporada en texto sobre comida navideña (stock) y giro: «…y tú, en dónde vas a cocinar los pedidos». Ref.: @colombiaentuplato en TikTok, «Llega noviembre y nosotros en Colombia pensando en qué vamos a cenar» (390 mil, 80 veces). Solo música de `audio.musica_real`. **Ficha Idea (Radar 30 nov).**
 27. **«Así preparamos este pedido»** en una cocina de La Flora → detrás de cámaras de un pedido concreto con video real (requiere grabación de Carlos o de un inquilino con autorización). Ref.: @cocinasiete, «Así preparamos este pedido: fajitas de res» (5,6 mil en 1 día) y «Bandeja paisa» (17,6 mil).
 
 ## 6. Semana del 8 nov 2026 (T4)
