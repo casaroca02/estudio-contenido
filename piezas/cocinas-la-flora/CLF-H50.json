@@ -1,0 +1,36 @@
+{
+ "marca": "cocinas-la-flora",
+ "codigo": "CLF-H50",
+ "tipo": "historia",
+ "lamina": {
+  "tipo": "anotada",
+  "titulo": "Esto trae tu *cocina*",
+  "texto": "Foto real en Chipichape. Nos ajustamos a lo que necesitas.",
+  "imagen": "assets/reales/modulo_cocina_frente.jpg",
+  "puntos": [
+   {
+    "x": 54,
+    "y": 33,
+    "texto": "Campana extractora"
+   },
+   {
+    "x": 61,
+    "y": 58,
+    "texto": "2 o más puntos de gas",
+    "lado": "izq"
+   },
+   {
+    "x": 72,
+    "y": 70,
+    "texto": "Lavaplatos en acero",
+    "lado": "izq"
+   },
+   {
+    "x": 38,
+    "y": 85,
+    "texto": "Cocina 100 % privada"
+   }
+  ],
+  "variante": "salvia"
+ }
+}

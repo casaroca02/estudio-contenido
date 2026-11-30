@@ -1,0 +1,24 @@
+{
+ "marca": "cocinas-la-flora",
+ "codigo": "CLF-H53",
+ "tipo": "historia",
+ "lamina": {
+  "tipo": "collage",
+  "titulo": "Así se ve tu cocina por *dentro*",
+  "texto": "Responde QUIERO VERLA.",
+  "fotos": [
+   {
+    "imagen": "assets/reales/modulo_cocina_frente.jpg",
+    "texto": "Tu módulo"
+   },
+   {
+    "imagen": "assets/reales/cuarto_frio.jpg",
+    "texto": "Cuarto frío"
+   },
+   {
+    "imagen": "assets/reales/modulo_entrada_vertical.jpg",
+    "texto": "La entrada"
+   }
+  ]
+ }
+}

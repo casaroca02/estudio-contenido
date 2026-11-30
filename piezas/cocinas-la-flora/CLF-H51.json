@@ -1,0 +1,13 @@
+{
+ "marca": "cocinas-la-flora",
+ "codigo": "CLF-H51",
+ "tipo": "historia",
+ "lamina": {
+  "titulo": "Diciembre trae más pedidos. ¿Tu cocina *da*?",
+  "texto": "Responde SÍ o NO.",
+  "imagen": "assets/personajes/andres_olla.png",
+  "sticker": "Chef Andrés pregunta",
+  "foco": "center 18%",
+  "variante": "oscuro"
+ }
+}

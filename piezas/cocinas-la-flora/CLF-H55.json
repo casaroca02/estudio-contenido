@@ -1,0 +1,12 @@
+{
+ "marca": "cocinas-la-flora",
+ "codigo": "CLF-H55",
+ "tipo": "historia",
+ "lamina": {
+  "tipo": "inmersiva",
+  "titulo": "Responde *COCINA*: fotos y precios",
+  "texto": "Te los mandamos por mensaje.",
+  "imagen": "assets/reales/modulo_entrada_vertical.jpg",
+  "etiqueta": "La Flora · Chipichape"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "marca": "cocinas-la-flora",
+ "codigo": "CLF-P04",
+ "tipo": "post",
+ "lamina": {
+  "tipo": "collage",
+  "titulo": "¿Casa o *cocina* este diciembre?",
+  "texto": "Comenta CASA o COCINA.",
+  "fotos": [
+   {
+    "imagen": "assets/reales/modulo_cocina_vertical.jpg",
+    "texto": "Tu cocina privada"
+   },
+   {
+    "imagen": "assets/reales/modulo_vacio_equipado.jpg",
+    "texto": "Espacio para producir"
+   }
+  ]
+ }
+}

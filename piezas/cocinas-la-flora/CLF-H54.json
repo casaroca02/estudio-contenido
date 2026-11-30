@@ -1,0 +1,23 @@
+{
+ "marca": "cocinas-la-flora",
+ "codigo": "CLF-H54",
+ "tipo": "historia",
+ "lamina": {
+  "tipo": "encuesta",
+  "titulo": "¿Team casa o team *cocina*?",
+  "opciones": [
+   {
+    "titulo": "Team casa",
+    "texto": "Cocino donde siempre",
+    "imagen": "assets/stock/postres/pixabay-5581806.jpg"
+   },
+   {
+    "titulo": "Team cocina",
+    "texto": "Espacio privado para producir",
+    "imagen": "assets/reales/modulo_cocina_frente.jpg"
+   }
+  ],
+  "texto": "Responde CASA o COCINA",
+  "variante": "durazno"
+ }
+}

@@ -1,4 +1,74 @@
-{"marca":"cocinas-la-flora","codigo":"CLF-007","tipo":"reel","escenas":[
- {"titulo":"Local en el norte de Cali: *$5,3 M* al mes","texto":"Valor de referencia. Mira la otra opción","imagen":"assets/stock/cocina-profesional/pixabay-2616326.jpg","segundos":3.5},
- {"titulo":"Sin comedor, fachada ni meseros que nadie ve","barra":true,"imagen":"assets/img/burger_papas.webp","segundos":3.5,"fs":100},
- {"titulo":"Tu cocina oculta, desde *$1,3 M*","texto":"Solo el espacio · contrato desde 6 meses","imagen":"assets/img/wok.webp","segundos":3.5}]}
+{
+ "marca": "cocinas-la-flora",
+ "codigo": "CLF-007",
+ "tipo": "reel",
+ "escenas": [
+  {
+   "modo": "kinetic",
+   "titulo": "Local en el norte: *5,3 M* al mes",
+   "texto": "Valor de referencia",
+   "segundos": 3.2,
+   "fs": 130,
+   "fondo": "oscuro",
+   "top": 620
+  },
+  {
+   "modo": "barras",
+   "titulo": "Mismo norte, otra *cuenta*",
+   "items": [
+    {
+     "label": "Local a la calle",
+     "valor": 5.3,
+     "prefijo": "",
+     "sufijo": " M"
+    },
+    {
+     "label": "Tu cocina oculta, desde",
+     "valor": 1.3,
+     "prefijo": "$",
+     "sufijo": " M",
+     "destacado": true
+    }
+   ],
+   "nota": "Local: valor de referencia. Cocina: solo el espacio.",
+   "segundos": 4.2
+  },
+  {
+   "modo": "foto",
+   "titulo": "Pagas donde produces",
+   "imagen": "assets/reales/modulo_cocina_frente.jpg",
+   "texto": "Cocina 100 % privada en Chipichape, norte de Cali.",
+   "segundos": 3.4
+  },
+  {
+   "modo": "checklist",
+   "titulo": "Apoyo visible",
+   "items": [
+    "Contrato desde 6 meses",
+    "Con o sin equipos: tú eliges",
+    "Arranque rápido, poco papeleo"
+   ],
+   "segundos": 3.6,
+   "mini": "assets/reales/modulo_cocina_vertical.jpg",
+   "mini_top": 1270,
+   "mini_alto": 470,
+   "mini_delay": 1.8
+  },
+  {
+   "modo": "personaje",
+   "personaje": "andres",
+   "pose": "libreta",
+   "titulo": "Haz la cuenta con nosotros",
+   "texto": "Cocina oculta, apoyo visible",
+   "segundos": 3.2
+  }
+ ],
+ "cta_segundos": 3.4,
+ "musica": "Hey Linda",
+ "musica_inicio": 47,
+ "voz": {
+  "texto": "[warm, friendly] Un local en el norte de Cali cuesta cerca de cinco millones trescientos mil al mes. Tu cocina oculta privada en La Flora, desde un millón trescientos mil, solo el espacio. Escríbenos COCINA.",
+  "voz": "masculina",
+  "voice_id": "M64I64ENmO2dliUo0xY7"
+ }
+}

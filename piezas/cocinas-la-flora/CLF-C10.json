@@ -1,0 +1,65 @@
+{
+ "marca": "cocinas-la-flora",
+ "codigo": "CLF-C10",
+ "tipo": "carrusel",
+ "laminas": [
+  {
+   "tipo": "personaje",
+   "personaje": "emprendedora",
+   "pose": "celular",
+   "titulo": "Me pidieron más de lo que *cabía*",
+   "texto": "Dramatización. Desliza →"
+  },
+  {
+   "tipo": "claro",
+   "variante": "durazno",
+   "titulo": "La cocina de casa ya no *alcanza*",
+   "texto": "Ollas en el comedor, la familia esperando la estufa y pedidos hasta tarde."
+  },
+  {
+   "tipo": "personaje",
+   "personaje": "andres",
+   "pose": "olla",
+   "titulo": "Te entiendo. *Hablemos*",
+   "texto": "Una cocina privada te deja producir a tu ritmo."
+  },
+  {
+   "tipo": "vs",
+   "variante": "salvia",
+   "titulo": "Casa vs. cocina *privada*",
+   "izq": {
+    "titulo": "En tu casa",
+    "items": [
+     "Compartes estufa y horario",
+     "Produces lo que cabe"
+    ]
+   },
+   "der": {
+    "titulo": "Cocina La Flora",
+    "items": [
+     "100 % privada, solo para producir",
+     "2 o más puntos de gas: nos ajustamos a tu necesidad"
+    ]
+   }
+  },
+  {
+   "tipo": "checklist",
+   "variante": "durazno",
+   "titulo": "El apoyo que se *ve*",
+   "items": [
+    "Arranque rápido",
+    "Poco papeleo",
+    "Nos ajustamos a tu necesidad",
+    "Contrato desde 6 meses"
+   ],
+   "nota": "Solo espacio, con equipos u opción de compra."
+  },
+  {
+   "titulo": "Tu cocina, *lista* en La Flora",
+   "texto": "Foto real. Agenda tu visita en Chipichape.",
+   "imagen": "assets/reales/modulo_cocina_vertical.jpg",
+   "foto_real": true,
+   "alto": 620
+  }
+ ]
+}

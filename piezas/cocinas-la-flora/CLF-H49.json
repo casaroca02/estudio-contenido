@@ -1,0 +1,11 @@
+{
+ "marca": "cocinas-la-flora",
+ "codigo": "CLF-H49",
+ "tipo": "historia",
+ "lamina": {
+  "titulo": "¿Cuántos pedidos sacas al *día*?",
+  "texto": "Responde: 10, 30, 50 o más.",
+  "imagen": "assets/stock/cocina-profesional/unsplash-rO6709B116E.jpg",
+  "sticker": "Encuesta"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "marca": "cocinas-la-flora",
+ "codigo": "CLF-C11",
+ "tipo": "carrusel",
+ "laminas": [
+  {
+   "tipo": "inmersiva",
+   "titulo": "Las cuentas claras de tu *cocina*",
+   "imagen": "assets/reales/modulo_cocina_frente.jpg",
+   "etiqueta": "La Flora · Chipichape"
+  },
+  {
+   "tipo": "dato",
+   "dato": "$1,3 M",
+   "titulo": "al mes, solo el *espacio*",
+   "texto": "Es el precio desde. Contrato desde 6 meses."
+  },
+  {
+   "tipo": "dato",
+   "variante": "oscuro",
+   "dato": "$350 mil",
+   "titulo": "de servicios al mes, en *promedio*",
+   "texto": "Gas, agua y electricidad. Es un valor promedio."
+  },
+  {
+   "tipo": "checklist",
+   "variante": "durazno",
+   "titulo": "Tú eliges la *modalidad*",
+   "items": [
+    "Solo espacio",
+    "Con equipos",
+    "Con opción de compra de los equipos"
+   ],
+   "nota": "Nos ajustamos a tu necesidad."
+  },
+  {
+   "tipo": "pasos",
+   "variante": "salvia",
+   "titulo": "Así *arrancas*",
+   "items": [
+    "Escríbenos|COCINA al 320 770 9238",
+    "Visítanos|Conoce la cocina en La Flora",
+    "Elige|La modalidad que te sirve",
+    "Arranca|Poco papeleo, arranque rápido"
+   ]
+  },
+  {
+   "titulo": "Pagas solo el *espacio*",
+   "texto": "Cocina 100 % privada en el norte de Cali. Foto real.",
+   "imagen": "assets/reales/modulo_cocina_puerta.jpg",
+   "foto_real": true,
+   "alto": 620
+  }
+ ]
+}
