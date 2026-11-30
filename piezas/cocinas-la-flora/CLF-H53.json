@@ -8,16 +8,16 @@
   "texto": "Responde QUIERO VERLA.",
   "fotos": [
    {
-    "imagen": "assets/reales/modulo_cocina_frente.jpg",
+    "imagen": "assets/reales/modulo_cocina_puerta.jpg",
     "texto": "Tu módulo"
-   },
-   {
-    "imagen": "assets/reales/cuarto_frio.jpg",
-    "texto": "Cuarto frío"
    },
    {
     "imagen": "assets/reales/modulo_entrada_vertical.jpg",
     "texto": "La entrada"
+   },
+   {
+    "imagen": "assets/reales/cuarto_frio.jpg",
+    "texto": "Cuarto frío"
    }
   ]
  }

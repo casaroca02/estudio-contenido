@@ -14,10 +14,9 @@
    {
     "titulo": "Team cocina",
     "texto": "Espacio privado para producir",
-    "imagen": "assets/reales/modulo_cocina_frente.jpg"
+    "imagen": "assets/reales/modulo_vacio_equipado.jpg"
    }
   ],
-  "texto": "Responde CASA o COCINA",
-  "variante": "durazno"
+  "texto": "Responde CASA o COCINA"
  }
 }
