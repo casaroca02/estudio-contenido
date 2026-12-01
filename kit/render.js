@@ -386,7 +386,7 @@ function realBody(m, l, i, n, H, fmt) {
   }
   if (l.tipo === 'collage') {
     const fotos = l.fotos || [];
-    const pos = tall ? [[70, 520, 560, -6], [470, 640, 540, 5], [170, 1040, 600, -2]] : [[40, 280, 560, -5], [470, 640, 540, 4], [0, 0, 0, 0]];
+    const pos = tall ? [[36, 530, 460, -4], [568, 560, 440, 4], [270, 1010, 500, -2]] : [[40, 280, 560, -5], [470, 640, 540, 4], [0, 0, 0, 0]];
     const pol = fotos.slice(0, tall ? 3 : 2).map((f, k) => { const [x, y, w, r] = pos[k]; const hh = Math.round(w * 0.72); return `<div class="polaroid" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)"><div style="width:${w}px;height:${hh}px;background-image:url(${u(f.imagen)})"></div><p>${esc(f.texto || '')}</p></div>`; }).join('');
     return `<div class="s luz${v || ' v-acento'}"><div class="fhead" style="top:${tall ? 225 : 80}px"><h1 style="--fs:${l.fs || (tall ? 90 : 72)}px">${rich(l.titulo)}</h1>${l.texto ? `<p>${rich(l.texto)}</p>` : ''}</div>${pol}${cta}</div>`;
   }
@@ -506,7 +506,7 @@ function motionBody(m, e, H) {
     if (!inner) throw new Error('modo de escena desconocido: ' + e.modo);
   }
   // Foto real pequeña y luminosa debajo del contenido (llena el espacio inferior en motion graphics)
-  const mini = e.mini ? `<div class="a-up" style="animation-delay:${e.mini_delay || 0.9}s;position:absolute;left:60px;right:60px;top:${e.mini_top || 1100}px;height:${e.mini_alto || 560}px;border-radius:40px;overflow:hidden;box-shadow:0 26px 60px rgba(15,13,12,.22)"><div class="a-zoom" style="position:absolute;inset:0;background:url(${fileUrl(m, e.mini)}) center/cover;filter:brightness(1.1) contrast(1.06) saturate(1.15)"></div><div class="chipreal" style="top:24px;right:24px">${camSvg}FOTO REAL</div></div>` : '';
+  const mini = e.mini ? `<div class="a-up" style="animation-delay:${e.mini_delay || 0.9}s;position:absolute;left:60px;right:60px;top:${e.mini_top || 1100}px;height:${e.mini_alto || 560}px;border-radius:40px;overflow:hidden;box-shadow:0 26px 60px rgba(15,13,12,.22)"><div class="a-zoom" style="position:absolute;inset:0;background:url(${fileUrl(m, e.mini)}) center/cover;filter:brightness(1.1) contrast(1.06) saturate(1.15)"></div>${e.mini_real === false ? '' : `<div class="chipreal" style="top:24px;right:24px">${camSvg}FOTO REAL</div>`}</div>` : '';
   return `<div class="s ${cls}">${bgImg}${glow}${lab}${inner}${mini}</div>`;
 }
 

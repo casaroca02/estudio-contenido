@@ -1,0 +1,10 @@
+{"marca":"cocinas-la-flora","codigo":"CLF-011","tipo":"reel",
+ "escenas":[
+  {"modo":"kinetic","titulo":"¿Haces *almuerzos* a domicilio?","texto":"Esto es para ti","segundos":3.0,"fs":130,"fondo":"acento","top":640},
+  {"modo":"foto","titulo":"Los pedidos *crecen*","imagen":"assets/stock/almuerzos/unsplash-1569419927926.jpg","texto":"Y las ollas ya no caben en tu casa.","segundos":3.2,"foto_real":false},
+  {"modo":"foto","titulo":"Tu cocina *privada*","imagen":"assets/reales/modulo_cocina_frente.jpg","puntos":[{"x":55.6,"y":34,"texto":"Campana extractora"},{"x":64.6,"y":57,"texto":"2 o más puntos de gas","lado":"izq"},{"x":41,"y":86,"texto":"Cocina 100 % privada"}],"texto":"Foto real · La Flora, Chipichape","segundos":4.2},
+  {"modo":"contador","antes":"Desde","valor":1.3,"prefijo":"$","sufijo":" M","titulo":"al mes · solo el *espacio*","texto":"Contrato desde 6 meses","segundos":3.6,"mini":"assets/reales/modulo_cocina_vertical.jpg","mini_top":1080,"mini_alto":600,"mini_delay":1.6},
+  {"modo":"checklist","titulo":"Tú eliges cómo *arrancar*","items":["Solo el espacio","Con equipos","Opción de compra de los equipos"],"segundos":3.6,"mini":"assets/stock/almuerzos/unsplash-1768716575089.jpg","mini_top":1270,"mini_alto":470,"mini_delay":1.8,"mini_real":false},
+  {"modo":"kinetic","titulo":"Tú cocinas, nosotros te *apoyamos*","texto":"Poco papeleo, arranque rápido","segundos":2.8,"fs":120,"fondo":"claro","top":640}
+ ],
+ "cta_segundos":3.4,"musica":"Que la gasolina","musica_inicio":20,"volumen_musica":0.95}

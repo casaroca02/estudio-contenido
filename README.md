@@ -60,7 +60,7 @@ Escena de motion graphic: lleva `modo` (y `segundos`, por defecto 4):
 | `personaje` | `personaje`, `pose`, `titulo`, `texto` | Personaje que respira, con globo y ondas de voz |
 | `foto` | `titulo`, `imagen`, `puntos:[{x,y,texto,lado}]`, `texto`, `foto_top`, `foto_alto`, `foco` | Foto real aclarada en tarjeta redondeada, con zoom suave y puntos que aparecen uno a uno |
 
-Cualquier escena de motion graphic acepta `mini` (foto real pequeña y luminosa en la parte baja), con `mini_top`, `mini_alto` y `mini_delay`, y `kinetic` acepta `top` para centrar el gancho.
+Cualquier escena de motion graphic acepta `mini` (foto real pequeña y luminosa en la parte baja), con `mini_top`, `mini_alto`, `mini_delay` y `mini_real: false` (quita el sello «FOTO REAL» si la foto es de stock), y `kinetic` acepta `top` para centrar el gancho.
 
 ### Capas para fotos o videos de stock (tipo `capas`)
 
