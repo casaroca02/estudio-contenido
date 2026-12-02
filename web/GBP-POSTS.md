@@ -2,6 +2,27 @@
 
 La más reciente va arriba. Carlos la copia y pega en el Perfil de Empresa (tipo «Novedad»), con la foto sugerida y el botón «Más información» hacia el enlace indicado.
 
+## 2026-12-02 · Dark kitchen en Cali
+
+**Foto sugerida:** `marcas/cocinas-la-flora/assets/reales/modulo_vacio_equipado.jpg` (módulo listo para recibir tus equipos).
+**Botón:** Más información → https://cocinaslaflora.com/dark-kitchen-cali/
+
+¿Quieres montar tu dark kitchen en Cali sin abrir un local?
+
+Dark kitchen, ghost kitchen o cocina oculta: es lo mismo. Una cocina profesional hecha solo para producir domicilios, sin salón ni mesas. Tus clientes piden por WhatsApp, redes o apps, y lo único que ven es tu marca y tu comida.
+
+En Cocinas La Flora, en el norte de Cali (La Flora, Chipichape):
+• Cocina 100 % privada, con puerta propia. No compartes con otras marcas.
+• Desde $1.300.000 al mes, solo el espacio. Servicios aparte: unos $350.000 al mes en promedio.
+• 2 o más puntos de gas, agua y electricidad: nos ajustamos a tu necesidad.
+• Solo espacio, con equipos u opción de compra de los equipos.
+• Contrato desde 6 meses, con arranque rápido y poco papeleo.
+
+Sirve para lanzar una marca virtual, abrir una sede de domicilios de tu restaurante o salir de la cocina de tu casa.
+
+Cocina oculta, apoyo visible.
+Escríbenos COCINA · WhatsApp 320 770 9238
+
 ## 2026-11-25 · Cocina para domicilios en Cali
 
 **Foto sugerida:** `marcas/cocinas-la-flora/assets/reales/modulo_cocina_vertical.jpg` (módulo privado con campana, estufa, nevera y lavaplatos).

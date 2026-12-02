@@ -32,7 +32,7 @@ Ser el primer resultado en Google (orgánico y Google Maps) en Cali para las bú
 - [x] 11 nov: crear /que-es-una-cocina-oculta/ (explica el término: mucha gente en Cali no lo entiende).
 - [x] 18 nov: crear /cuanto-cuesta-arrendar-una-cocina-cali/ (precio, servicios, comparación con un local de referencia $5,3 M).
 - [x] 25 nov: crear /cocina-para-domicilios-cali/.
-- [ ] Crear /dark-kitchen-cali/.
+- [x] 2 dic: crear /dark-kitchen-cali/ (enlace desde las preguntas de la principal; el pie ya no admite más enlaces en escritorio).
 - [ ] Crear /cocina-industrial-arriendo-cali/.
 - [ ] Páginas por nicho: postres, almuerzos, catering y eventos, marcas virtuales.
 - [ ] Mejorar el schema LocalBusiness (geo, horario 8:00–22:00, areaServed Cali y Yumbo) cuando Carlos autorice la dirección.
@@ -40,6 +40,7 @@ Ser el primer resultado en Google (orgánico y Google Maps) en Cali para las bú
 - [ ] Acortar el título (hoy 74 caracteres, máx. 60) y la meta descripción (hoy 210, máx. 155) de la página principal. Es solo metadato, sin cambio visible.
 
 ## Pendientes de Carlos
+- 2 dic: el pie de la principal ya no admite más enlaces en escritorio (con uno más se aplasta el logo). Propuesta para aprobar: pasar los enlaces de las guías a una segunda fila del pie («Guías: …»). Mientras tanto, las páginas nuevas se enlazan desde las preguntas.
 - [x] 5 nov: Cloudflare Pages conectado al repositorio (proyecto cocinaslaflora-web, carpeta `web/`); dominio cocinaslaflora.com y www movidos al proyecto nuevo.
 - Google Search Console: verificar el dominio (Cloudflare lo hace con un clic) y enviar el sitemap.
 - Pasar los códigos de Google Analytics 4 y del Pixel de Meta.
