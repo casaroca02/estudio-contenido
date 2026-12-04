@@ -12,9 +12,10 @@
     "texto": "Tu cocina privada"
    },
    {
-    "imagen": "assets/reales/modulo_vacio_equipado.jpg",
+    "imagen": "assets/reales/modulo_cocina_puerta.jpg",
     "texto": "Espacio para producir"
    }
-  ]
+  ],
+  "variante": "durazno"
  }
 }
