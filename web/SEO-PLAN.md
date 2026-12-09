@@ -33,7 +33,7 @@ Ser el primer resultado en Google (orgánico y Google Maps) en Cali para las bú
 - [x] 18 nov: crear /cuanto-cuesta-arrendar-una-cocina-cali/ (precio, servicios, comparación con un local de referencia $5,3 M).
 - [x] 25 nov: crear /cocina-para-domicilios-cali/.
 - [x] 2 dic: crear /dark-kitchen-cali/ (enlace desde las preguntas de la principal; el pie ya no admite más enlaces en escritorio).
-- [ ] Crear /cocina-industrial-arriendo-cali/.
+- [x] 9 dic: crear /cocina-industrial-arriendo-cali/ (enlace desde las preguntas de la principal).
 - [ ] Páginas por nicho: postres, almuerzos, catering y eventos, marcas virtuales.
 - [ ] Mejorar el schema LocalBusiness (geo, horario 8:00–22:00, areaServed Cali y Yumbo) cuando Carlos autorice la dirección.
 - [ ] Optimizar peso de videos e imágenes (Core Web Vitals).

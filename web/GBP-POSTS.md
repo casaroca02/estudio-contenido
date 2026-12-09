@@ -2,6 +2,27 @@
 
 La más reciente va arriba. Carlos la copia y pega en el Perfil de Empresa (tipo «Novedad»), con la foto sugerida y el botón «Más información» hacia el enlace indicado.
 
+## 2026-12-09 · Cocina industrial en arriendo en Cali
+
+**Foto sugerida:** `marcas/cocinas-la-flora/assets/reales/modulo_cocina_puerta.jpg` (cocina privada con puerta propia, campana industrial y mesones de acero).
+**Botón:** Más información → https://cocinaslaflora.com/cocina-industrial-arriendo-cali/
+
+¿Buscas una cocina industrial en arriendo en Cali?
+
+Montar una cocina desde cero es caro: local, obra, instalaciones de gas, extracción y un comedor que no usas si vendes a domicilio. Aquí llegas a producir, no a hacer obra.
+
+En Cocinas La Flora, en el norte de Cali (La Flora, Chipichape):
+• Cocina 100 % privada, con puerta propia y campana industrial.
+• Desde $1.300.000 al mes, solo el espacio. Servicios aparte: unos $350.000 al mes en promedio.
+• 2 o más puntos de gas, agua y electricidad: nos ajustamos a tu necesidad.
+• Con tus equipos, con los nuestros o con opción de compra: pagas los equipos dentro del arriendo y quedan tuyos.
+• Contrato desde 6 meses, con arranque rápido y poco papeleo.
+
+Sirve si vendes desde casa, si tu restaurante necesita una sede de producción o si haces postres, almuerzos o catering por encargo.
+
+Cocina oculta, apoyo visible.
+Escríbenos COCINA · WhatsApp 320 770 9238
+
 ## 2026-12-02 · Dark kitchen en Cali
 
 **Foto sugerida:** `marcas/cocinas-la-flora/assets/reales/modulo_vacio_equipado.jpg` (módulo listo para recibir tus equipos).
