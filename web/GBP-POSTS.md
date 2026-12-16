@@ -2,6 +2,29 @@
 
 La más reciente va arriba. Carlos la copia y pega en el Perfil de Empresa (tipo «Novedad»), con la foto sugerida y el botón «Más información» hacia el enlace indicado.
 
+## 2026-12-16 · Cocina para postres en Cali
+
+**Foto sugerida:** `marcas/cocinas-la-flora/assets/reales/modulo_cocina_frente.jpg` (cocina privada con nevera, mesones de acero y lavaplatos).
+**Botón:** Más información → https://cocinaslaflora.com/cocina-para-postres-cali/
+
+¿Haces postres en casa y la nevera ya no te alcanza?
+
+Cuando rechazas un pedido porque no tienes dónde guardarlo, el problema ya no es tu receta. Es el espacio.
+
+En Cocinas La Flora, en el norte de Cali (La Flora, Chipichape), arriendas una cocina para producir postres, tortas y galletas:
+• 100 % privada. No compartes horno, nevera ni horarios.
+• Desde $1.300.000 al mes, solo el espacio. Servicios aparte: unos $350.000 al mes en promedio.
+• 2 o más puntos de gas, agua y electricidad: nos ajustamos a tu necesidad.
+• Con tus equipos, con los nuestros o con opción de compra.
+• Contrato desde 6 meses, con arranque rápido y poco papeleo.
+
+Sirve para tortas por encargo, postres a domicilio, mesas de dulces y eventos.
+
+Cuéntanos qué postres haces y agenda tu visita.
+
+Cocina oculta, apoyo visible.
+Escríbenos COCINA · WhatsApp 320 770 9238
+
 ## 2026-12-09 · Cocina industrial en arriendo en Cali
 
 **Foto sugerida:** `marcas/cocinas-la-flora/assets/reales/modulo_cocina_puerta.jpg` (cocina privada con puerta propia, campana industrial y mesones de acero).

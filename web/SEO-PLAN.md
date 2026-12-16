@@ -34,7 +34,8 @@ Ser el primer resultado en Google (orgánico y Google Maps) en Cali para las bú
 - [x] 25 nov: crear /cocina-para-domicilios-cali/.
 - [x] 2 dic: crear /dark-kitchen-cali/ (enlace desde las preguntas de la principal; el pie ya no admite más enlaces en escritorio).
 - [x] 9 dic: crear /cocina-industrial-arriendo-cali/ (enlace desde las preguntas de la principal).
-- [ ] Páginas por nicho: postres, almuerzos, catering y eventos, marcas virtuales.
+- [x] 16 dic: crear /cocina-para-postres-cali/ (enlace desde las preguntas de la principal).
+- [ ] Páginas por nicho que faltan (una por semana): almuerzos, catering y eventos, marcas virtuales.
 - [ ] Mejorar el schema LocalBusiness (geo, horario 8:00–22:00, areaServed Cali y Yumbo) cuando Carlos autorice la dirección.
 - [ ] Optimizar peso de videos e imágenes (Core Web Vitals).
 - [ ] Acortar el título (hoy 74 caracteres, máx. 60) y la meta descripción (hoy 210, máx. 155) de la página principal. Es solo metadato, sin cambio visible.
@@ -42,5 +43,6 @@ Ser el primer resultado en Google (orgánico y Google Maps) en Cali para las bú
 ## Pendientes de Carlos
 - 2 dic: el pie de la principal ya no admite más enlaces en escritorio (con uno más se aplasta el logo). Propuesta para aprobar: pasar los enlaces de las guías a una segunda fila del pie («Guías: …»). Mientras tanto, las páginas nuevas se enlazan desde las preguntas.
 - [x] 5 nov: Cloudflare Pages conectado al repositorio (proyecto cocinaslaflora-web, carpeta `web/`); dominio cocinaslaflora.com y www movidos al proyecto nuevo.
+- **Prioridad (16 dic):** 3 de las 6 páginas publicadas antes del 16 dic no salen en la búsqueda site:. Hay que confirmar en Search Console si están indexadas y pedir la indexación.
 - Google Search Console: verificar el dominio (Cloudflare lo hace con un clic) y enviar el sitemap.
 - Pasar los códigos de Google Analytics 4 y del Pixel de Meta.
