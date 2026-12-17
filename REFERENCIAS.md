@@ -72,7 +72,7 @@ Nuevas (8 nov 2026):
 Nuevas (15 nov 2026):
 
 13. **Temporada de diciembre:** «¿Los pedidos de Navidad no caben en tu cocina?» → producir en volumen en una cocina 100 % privada, contrato desde 6 meses. Sin urgencia falsa. **Publicada como CLF-017 (27 nov).**
-14. **Reto con meta:** «¿Cuál es tu meta de pedidos al día?» → la emprendedora dice su meta y Chef Andrés muestra qué cambia con cocina propia. Sin cifras de ventas inventadas.
+14. [x] **Reto con meta:** «¿Cuál es tu meta de pedidos al día?» → la emprendedora dice su meta y Chef Andrés muestra qué cambia con cocina propia. Sin cifras de ventas inventadas.
 15. **Pregunta de barrio para comentar:** «¿Desde qué barrio cocinas?». **Publicada como CLF-H47 (28 nov).**
 16. **«¿Cocina oculta o local? Cuándo te conviene cada uno»** → respuesta honesta. Ref.: @danielbrisket, «Tuve que sacar mi cocina oculta y pasarme a un local» (8 mil). No mencionar a nadie por nombre.
 17. **«Nos preguntaron…»** → pregunta frecuente real del WhatsApp como gancho de texto en el segundo 0 y respuesta con foto real anotada. Solo preguntas que sí llegaron.
@@ -104,6 +104,13 @@ Nuevas (22 nov 2026):
 - [x] Idea 23 → ficha Idea (carrusel, no Reel con personajes).
 - [x] Nueva: «Me dijeron que desde la casa no iba a poder con tantos pedidos» → mostrar el volumen como respuesta (@soymanu_okk, IG, «Mirá», 1,1 M, 94,9x) → ficha Idea (Reel motion).
 - Señal: @telemedellin (700 mil, 106x) y @dani_master2 (744 mil, 88x): mini-documental del emprendedor de comida contando su historia desde cero; confirma la idea 7 (entrevista a un inquilino real, con autorización).
+
+**Radar 17 dic 2026** (Apify, búsqueda en TikTok; vidIQ en 0 créditos hasta el 24 dic, así que no hay múltiplos sobre la mediana):
+- [x] Nueva: «CONOCE TU PRÓXIMA COCINA OCULTA» (@stephaniebuatois, Cali, 100 seguidores: «CONOCE MI COCINA OCULTA DE SUSHI», 41 mil en 6 días; @zazonzora: «Así funciona una cocina oculta», 86,8 mil, 1.138 guardados) → ficha Idea (Reel).
+- [x] Nueva: «No tienes local. Tienes cocina.» (@aplausocafeypasion: «No tenemos local físico, somos un emprendimiento», 668 mil, 7.195 guardados) → ficha Idea (carrusel).
+- [x] Idea 14, llevada a enero → ficha Idea (post para comentar).
+- Señal: en TikTok, @cocinasiete suma 675,4 mil y 3.179 guardados con «Me están COPIANDO los almuerzos» (11 nov), muy por encima de Instagram: el público caleño de cocinas ocultas está en TikTok.
+- Señal: @kanashirorenato («¿14 mil soles en cajas para vender sushi? Lo que nadie te cuenta…», 16 dic, 7 mil en 1 día): costo concreto y serie por episodios; refuerza la idea 4.
 
 Nuevas (29 nov 2026):
 
