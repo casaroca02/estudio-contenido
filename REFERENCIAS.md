@@ -2,9 +2,11 @@
 
 Léelo en cada corrida, junto con `GUIA.md`. Aquí van los aprendizajes de las cuentas que Carlos pidió estudiar y de la investigación en Instagram, TikTok y YouTube. De estas cuentas se toman **ideas, ganchos y formatos**, nunca fotos, videos, música ni textos.
 
-Última actualización: 29 nov 2026 (T4 Estrategia semanal, con Apify y vidIQ; ver sección 9). Anteriores: 26 nov (Radar), 22 nov (sección 8), 15 nov (sección 7), 8 nov (sección 6) y 5 nov 2026. Las secciones 6 a 8 y las ideas 8 a 22 se recuperaron el 29 nov desde los respaldos del proyecto (no habían llegado al repositorio por fallas de push). Quien agregue un aprendizaje nuevo lo escribe aquí con fecha.
+Última actualización: 20 dic 2026 (T4 Estrategia semanal, con Apify en Instagram y TikTok; ver sección 10). Anteriores: 17 dic y 3 dic (Radar), 29 nov (sección 9), 26 nov (Radar), 22 nov (sección 8), 15 nov (sección 7), 8 nov (sección 6) y 5 nov 2026. Las secciones 6 a 8 y las ideas 8 a 22 se recuperaron el 29 nov desde los respaldos del proyecto (no habían llegado al repositorio por fallas de push). Quien agregue un aprendizaje nuevo lo escribe aquí con fecha.
 
 ## 1. Competidores directos
+
+**Revisión 20 dic 2026:** ninguno volvió a publicar. @cocinasdelrio sigue con último post el 28 jun 2026 (976 reproducciones; el resto, 215–308), el arriendo solo en el caption y sin precio: casi 6 meses inactivo. @cocinasocultas sigue en oct 2023. Sin cambios de oferta ni de precio.
 
 **Revisión 29 nov 2026:** ninguno volvió a publicar (4.ª semana seguida). @cocinasdelrio sigue con último post el 29 jun 2026 (958 reproducciones; el resto, 210–310) y el arriendo solo en el caption («Arriendos ❤️ WhatsApp…»), sin precio; @cocinasocultas sigue en oct 2023. Sin cambios de oferta ni de precio.
 
@@ -120,6 +122,14 @@ Nuevas (29 nov 2026):
 26. [x] **«Llega diciembre y en Colombia ya estamos pensando en…»** → frase cultural de temporada en texto sobre comida navideña (stock) y giro: «…y tú, en dónde vas a cocinar los pedidos». Ref.: @colombiaentuplato en TikTok, «Llega noviembre y nosotros en Colombia pensando en qué vamos a cenar» (390 mil, 80 veces). Solo música de `audio.musica_real`. **Ficha Idea (Radar 30 nov).**
 27. **«Así preparamos este pedido»** en una cocina de La Flora → detrás de cámaras de un pedido concreto con video real (requiere grabación de Carlos o de un inquilino con autorización). Ref.: @cocinasiete, «Así preparamos este pedido: fajitas de res» (5,6 mil en 1 día) y «Bandeja paisa» (17,6 mil).
 
+Nuevas (20 dic 2026):
+
+28. [x] **Aviso directo con fotos reales:** «COCINA OCULTA EN ARRIENDO · Norte de Cali» → carrusel de fotos reales, una por lámina, con muy poco texto y los datos oficiales al final. Ref.: @ardwick.kitchens en TikTok (Mánchester, 44 seguidores), publicación de fotos «Dark Kitchen space available to rent…» (61,2 mil reproducciones, 87 guardados). Es nuestro mismo negocio y solo usa fotos. **Ficha CLF-C13 (25 dic).**
+29. [x] **«¿Hoy cocinas para otros?»** → pieza de conectar para el 24 de diciembre: reconocimiento a quien hoy entrega pedidos. Ref. (solo el tema): @cocinasiete, «La comida de TODA LA EMPRESA dependía de mí» (11,9 mil). **Ficha CLF-020 (24 dic).**
+30. **«¿Y si a última hora te triplican el pedido?»** → carrusel checklist: espacio, frío, fogones, entrega. Sin presentarlo como caso real. Ref.: @cocinasiete, «Nos pidieron 20 PLATOS navideños y a última hora querían triplicar el pedido» (11,7 mil).
+31. **«No sabía que en La Flora arriendan cocinas»** → descubrimiento en voz de vecino, con foto real desde el segundo 0. Ref.: @cocinasiete, «¿Cómo no sabía que también hacían CENAS NAVIDEÑAS?» (6 mil) y @maikyndiaz1 en TikTok, «El mejor descubrimiento que he hecho este año» (113,4 mil, 2.708 guardados).
+32. **«Día 1 de tu marca de domicilios»** → guía para enero: menú corto, empaque, cocina, primer pedido. Une la ficha Idea «Día 1 en tu cocina oculta». Ref.: @colombiaentuplato en TikTok, «Día 1, vendiendo bowls en Cali hasta que…» (400,2 mil, 6.907 guardados) y @postaempanadas.mx, «Día 8 abriendo mi dark kitchen» (125,6 mil).
+
 ## 6. Semana del 8 nov 2026 (T4)
 
 | Cuenta | Lo mejor de los últimos 10 | Nota |
@@ -174,6 +184,31 @@ Nuevas (29 nov 2026):
 **TikTok:** sin búsqueda esta semana (cada dos semanas). Próxima: 6 dic, con «cocina oculta Cali», «dark kitchen negocio» y «emprender comida Colombia».
 
 **Nuestras métricas (23–29 nov, Notion):** carruseles 61–76 vistas en 24 h (CLF-C03 76, CLF-C02 63 casi todo TikTok, CLF-C04 61); post CLF-P03 43; Reels con personajes muy abajo: CLF-014 17 y CLF-017 5. 0 guardados, 0 envíos, 0 conversaciones de WhatsApp registradas. **Lectura:** el carrusel con cifras sigue siendo lo que mejor rinde; los Reels con personajes no despegan. Repetir: carruseles de cifras oficiales y fotos reales; en Reels, abrir con la cocina real o el precio en texto grande (ideas 24 y 26) en vez del personaje.
+
+## 10. Semana del 20 dic 2026 (T4)
+
+Últimos 10 posts por cuenta (Apify, 20 dic). Reproducciones = videoPlayCount. No hay revisión de T4 del 6 ni del 13 dic, así que se incluye lo mejor desde el 30 nov. Lectura hecha sobre los textos de las publicaciones, no sobre los videos.
+
+| Cuenta | Semana del 14 al 20 dic | Desde el 30 nov | Nota |
+|---|---|---|---|
+| @encubiertos1 | «Cuando la comida está tan buena que hasta los clientes de otros lugares terminan llegando aquí» 15.531 (14 dic) · chicharrón 3.896 · hamburguesa 2.432 | «Salchipapa… comenta SALCHIPAPA» 7.187 (12 comentarios) · «El chef se toma demasiado en serio consentir al cliente» 6.524 | El producto solo rinde 2–6 mil; la anécdota con humor, 15 mil. |
+| @cocinasiete | «¿Cómo no sabía que también hacían CENAS NAVIDEÑAS?» 6.004 (16 dic) | «La comida de TODA LA EMPRESA dependía de mí» 11.906 · «Nos pidieron 20 PLATOS navideños y querían triplicar el pedido» 11.716 | Vende Navidad con precio visible (plato navideño desde $8.900 por 100 unidades; pollo relleno $42.500). El video promocional sin historia se quedó en 3.501. |
+| @danielcocinaoculta (danielbrisket) | «Me hizo trampa la Querida» 15.783 (99 comentarios) · «Chicken sandwich City Plaza» 12.790 | «En el minuto 2:25 la Querida me da un regalo» 31.499 (261 comentarios) | Ya en local. Su vida personal comenta mucho más que el producto. |
+| @mrmagoo_cocinaoculta | «Ellas lo recomiendan» 1.134 | «Pregúntenselo a ella» 1.872 | Se recupera al mostrar personas (venía de 345–390). |
+
+**Los 3 ganchos de la semana:**
+1. [«Me hizo trampa la Querida»](https://www.instagram.com/p/DhA3PAehJTk/) (@danielbrisket, 15,8 mil, 99 comentarios): conflicto pequeño y personal que obliga a ver el final. Para nosotros: abrir con una situación, no con la oferta.
+2. [«…hasta los clientes de otros lugares terminan llegando aquí»](https://www.instagram.com/p/Dg71vzNxyBi/) (@encubiertos1, 15,5 mil): anécdota con humor; triplica sus videos de solo producto.
+3. [«Chicken sandwich City Plaza»](https://www.instagram.com/p/Dg8p47-spj1/) (@danielbrisket, 12,8 mil): nombre del producto + lugar, sin más. Es la misma lógica de aviso directo de la idea 28.
+
+**TikTok (Apify, 20 dic; «cocina oculta Cali», «dark kitchen negocio», «emprender comida Colombia»):**
+- @ardwick.kitchens, con **44 seguidores**, logró 61,2 mil con fotos de una cocina oculta en arriendo. Con @stephaniebuatois (Cali, 100 seguidores, 41 mil; Radar 17 dic) muestra que una cuenta pequeña sí puede tener alcance si enseña el espacio real.
+- @cocinasiete, «Me están COPIANDO los almuerzos»: ya suma 692,9 mil y 3.218 guardados. @zazonzora, «Así funciona una cocina oculta»: 88 mil y 1.161 guardados.
+- @povconmau, «Paola crea bebidas desde un dark kitchen de 2 m²»: 230,4 mil y 5.635 guardados (30 abr): emprendedor real + espacio pequeño.
+
+**vidIQ:** 0 créditos hasta el 24 dic; sin búsqueda de outliers esta semana.
+
+**Nuestras métricas (Metricool, 20 dic):** sin publicaciones del 7 al 20 dic. Última semana activa (30 nov–6 dic): CLF-007 80 vistas, CLF-011 77, CLF-P04 75, CLF-C10 69, CLF-C11 68, CLF-006 67, CLF-005 16, CLF-016 12; 0 guardados y 0 envíos en todas. Casi todo es TikTok (66–78 por pieza); Instagram da de 1 a 4 vistas por pieza. Seguidores: 2 en Instagram y 0 en TikTok. **Lectura:** con 12 a 80 vistas por pieza no hay muestra para decir qué gancho gana; la diferencia entre formatos es ruido. Lo que frena es la distribución (no hay audiencia inicial) y, desde el 7 dic, la falta de publicaciones. Corrige la lectura de la sección 9: los Reels con precio o pregunta directa (CLF-007, CLF-011, CLF-006) rindieron igual que los carruseles; los dos más bajos fueron CLF-005 y CLF-016.
 
 ## 5. Lo que no se copia
 
