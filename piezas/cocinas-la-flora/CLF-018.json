@@ -1,0 +1,7 @@
+{"marca": "cocinas-la-flora", "codigo": "CLF-018", "tipo": "reel", "escenas": [
+ {"modo": "kinetic", "titulo": "CONOCE TU PRÓXIMA *COCINA OCULTA*", "texto": "La Flora, norte de Cali", "segundos": 3.4, "fs": 118, "fondo": "acento", "top": 260, "mini": "assets/reales/modulo_entrada_vertical.jpg", "mini_top": 900, "mini_alto": 700, "mini_delay": 0.1},
+ {"modo": "foto", "titulo": "Así es por *dentro*", "imagen": "assets/reales/modulo_cocina_frente.jpg", "puntos": [{"x": 55.6, "y": 34, "texto": "Campana extractora"}, {"x": 64.6, "y": 57, "texto": "2 o más puntos de gas", "lado": "izq"}, {"x": 80.4, "y": 70, "texto": "Lavaplatos en acero", "lado": "izq"}, {"x": 41, "y": 86, "texto": "Cocina 100 % privada"}], "texto": "Nos ajustamos a tu necesidad.", "segundos": 5},
+ {"modo": "foto", "titulo": "Hecha para *producir*", "imagen": "assets/reales/modulo_cocina_vertical.jpg", "texto": "Sin mesas: solo domicilios y encargos.", "segundos": 3.2},
+ {"modo": "contador", "antes": "Desde", "valor": 1.3, "prefijo": "$", "sufijo": " M", "titulo": "al mes · solo el *espacio*", "texto": "Contrato desde 6 meses", "segundos": 3.6, "mini": "assets/reales/modulo_cocina_puerta.jpg", "mini_top": 1080, "mini_alto": 600, "mini_delay": 1.6},
+ {"modo": "checklist", "titulo": "Tú eliges cómo *arrancar*", "items": ["Solo el espacio", "Espacio con equipos", "Opción de compra de los equipos"], "segundos": 3.4}
+], "cta_segundos": 3.4, "musica": "Hey Linda", "musica_inicio": 75}

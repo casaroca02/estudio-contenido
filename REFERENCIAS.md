@@ -82,7 +82,7 @@ Nuevas (15 nov 2026):
 Nuevas (22 nov 2026):
 
 18. **«Nos pidieron más de lo que cabía en la cocina»** (temporada) → dramatización con personajes, no caso real. **Carrusel CLF-C10 (2 dic).**
-19. **«Nunca te contamos esto»** → decisión de negocio contada por Chef Andrés: por qué contrato desde 6 meses o por qué tres modalidades. Solo datos oficiales.
+19. [x] **«Nunca te contamos esto»** → decisión de negocio contada por Chef Andrés: por qué contrato desde 6 meses o por qué tres modalidades. Solo datos oficiales.
 20. **Debate de una línea para comentar:** «¿Arrendar cocina o seguir en casa? Comenta CASA o COCINA». **Post CLF-P04 (6 dic) e historia CLF-H54 (5 dic).**
 21. **La cuenta del día:** «Desde $1,3 M al mes: ¿cuánto es por día?» ≈ $43.000 al día solo el espacio. **Publicada como CLF-C09 (28 nov); historia CLF-H52 (3 dic).**
 22. **Respuesta a un comentario** → cuando llegue el primer comentario real con una duda u objeción, responderlo en video con foto real anotada. Solo comentarios que sí llegaron.
@@ -114,6 +114,11 @@ Nuevas (22 nov 2026):
 - Señal: en TikTok, @cocinasiete suma 675,4 mil y 3.179 guardados con «Me están COPIANDO los almuerzos» (11 nov), muy por encima de Instagram: el público caleño de cocinas ocultas está en TikTok.
 - Señal: @kanashirorenato («¿14 mil soles en cajas para vender sushi? Lo que nadie te cuenta…», 16 dic, 7 mil en 1 día): costo concreto y serie por episodios; refuerza la idea 4.
 
+**Radar 21 dic 2026** (vidIQ en 0 créditos hasta el 24 dic: sin búsqueda de outliers; se pasaron a ficha ideas ya listas):
+- [x] Idea 30 → ficha Idea (carrusel checklist).
+- [x] Idea 31 → ficha Idea (Reel motion con foto real desde el segundo 0).
+- [x] Idea 19 → ficha Idea (carrusel con Chef Andrés; el «por qué» lo confirma Carlos antes de producir).
+
 Nuevas (29 nov 2026):
 
 23. [x] **«Nos cortaron el gas con 100 pedidos pendientes»** (anécdota dramatizada con personajes) → la emprendedora cuenta el susto en su casa; Chef Andrés responde con la cocina privada y «2 o más puntos de gas, agua y electricidad: nos ajustamos a tu necesidad». No prometer que el servicio nunca falla. Ref.: @encubiertos1, «Cuando crees que ya nada puede salir mal… ¡te cortan el gas con 100 pedidos pendientes!» (10,9 mil).
@@ -126,8 +131,8 @@ Nuevas (20 dic 2026):
 
 28. [x] **Aviso directo con fotos reales:** «COCINA OCULTA EN ARRIENDO · Norte de Cali» → carrusel de fotos reales, una por lámina, con muy poco texto y los datos oficiales al final. Ref.: @ardwick.kitchens en TikTok (Mánchester, 44 seguidores), publicación de fotos «Dark Kitchen space available to rent…» (61,2 mil reproducciones, 87 guardados). Es nuestro mismo negocio y solo usa fotos. **Ficha CLF-C13 (25 dic).**
 29. [x] **«¿Hoy cocinas para otros?»** → pieza de conectar para el 24 de diciembre: reconocimiento a quien hoy entrega pedidos. Ref. (solo el tema): @cocinasiete, «La comida de TODA LA EMPRESA dependía de mí» (11,9 mil). **Ficha CLF-020 (24 dic).**
-30. **«¿Y si a última hora te triplican el pedido?»** → carrusel checklist: espacio, frío, fogones, entrega. Sin presentarlo como caso real. Ref.: @cocinasiete, «Nos pidieron 20 PLATOS navideños y a última hora querían triplicar el pedido» (11,7 mil).
-31. **«No sabía que en La Flora arriendan cocinas»** → descubrimiento en voz de vecino, con foto real desde el segundo 0. Ref.: @cocinasiete, «¿Cómo no sabía que también hacían CENAS NAVIDEÑAS?» (6 mil) y @maikyndiaz1 en TikTok, «El mejor descubrimiento que he hecho este año» (113,4 mil, 2.708 guardados).
+30. [x] **«¿Y si a última hora te triplican el pedido?»** → carrusel checklist: espacio, frío, fogones, entrega. Sin presentarlo como caso real. Ref.: @cocinasiete, «Nos pidieron 20 PLATOS navideños y a última hora querían triplicar el pedido» (11,7 mil).
+31. [x] **«No sabía que en La Flora arriendan cocinas»** → descubrimiento en voz de vecino, con foto real desde el segundo 0. Ref.: @cocinasiete, «¿Cómo no sabía que también hacían CENAS NAVIDEÑAS?» (6 mil) y @maikyndiaz1 en TikTok, «El mejor descubrimiento que he hecho este año» (113,4 mil, 2.708 guardados).
 32. **«Día 1 de tu marca de domicilios»** → guía para enero: menú corto, empaque, cocina, primer pedido. Une la ficha Idea «Día 1 en tu cocina oculta». Ref.: @colombiaentuplato en TikTok, «Día 1, vendiendo bowls en Cali hasta que…» (400,2 mil, 6.907 guardados) y @postaempanadas.mx, «Día 8 abriendo mi dark kitchen» (125,6 mil).
 
 ## 6. Semana del 8 nov 2026 (T4)
