@@ -1,5 +1,5 @@
 {"marca": "cocinas-la-flora", "codigo": "CLF-020", "tipo": "reel", "escenas": [
- {"modo": "kinetic", "titulo": "¿Hoy cocinas para *otros*?", "texto": "Esto es para ti", "segundos": 3.2, "fs": 130, "fondo": "claro", "top": 260, "mini": "assets/stock/emplatado/unsplash-DZt8M38gJ38.jpg", "mini_real": false, "mini_top": 860, "mini_alto": 740, "mini_delay": 0.1},
- {"modo": "foto", "titulo": "Gracias a ti, hay mesas *servidas*", "imagen": "assets/stock/emplatado/unsplash-KDVGz-qnHfc.jpg", "foto_real": false, "texto": "Cenas, postres y almuerzos hechos con tus manos.", "segundos": 3.8},
+ {"modo": "kinetic", "titulo": "¿Hoy cocinas para *otros*?", "texto": "Esto es para ti", "segundos": 3.2, "fs": 130, "fondo": "oscuro", "top": 260, "mini": "assets/stock/emplatado/unsplash-DZt8M38gJ38.jpg", "mini_real": false, "mini_top": 860, "mini_alto": 740, "mini_delay": 0.1},
+ {"modo": "foto", "titulo": "Gracias a ti, hay mesas *servidas*", "imagen": "assets/stock/emplatado/unsplash-KDVGz-qnHfc.jpg", "foto_real": false, "fondo": "oscuro", "texto": "Cenas, postres y almuerzos hechos con tus manos.", "segundos": 3.8},
  {"modo": "kinetic", "titulo": "Feliz Navidad de *Cocinas La Flora*", "texto": "Cocina oculta, apoyo visible", "segundos": 3.2, "fs": 120, "fondo": "claro", "top": 560}
 ], "cta_segundos": 3.4, "musica": "House - Flying", "musica_inicio": 90}
