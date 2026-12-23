@@ -2,6 +2,29 @@
 
 La más reciente va arriba. Carlos la copia y pega en el Perfil de Empresa (tipo «Novedad»), con la foto sugerida y el botón «Más información» hacia el enlace indicado.
 
+## 2026-12-23 · Cocina para almuerzos en Cali
+
+**Foto sugerida:** `marcas/cocinas-la-flora/assets/reales/modulo_cocina_puerta.jpg` (cocina privada con puerta propia, campana y mesones de acero).
+**Botón:** Más información → https://cocinaslaflora.com/cocina-para-almuerzos-cali/
+
+¿Vendes almuerzos desde tu casa y la estufa ya no da para más?
+
+Si cocinas el arroz, la sopa y el seco por turnos y empiezas de madrugada para llegar a tiempo, tu sazón ya funciona. Lo que te frena es el espacio.
+
+En Cocinas La Flora, en el norte de Cali (La Flora, Chipichape), arriendas una cocina para producir tu menú del día:
+• 100 % privada. No compartes fogones ni horarios a la hora pico.
+• Desde $1.300.000 al mes, solo el espacio. Servicios aparte: unos $350.000 al mes en promedio.
+• 2 o más puntos de gas, agua y electricidad: nos ajustamos a tu necesidad.
+• Con tus equipos, con los nuestros o con opción de compra.
+• Contrato desde 6 meses, con arranque rápido y poco papeleo.
+
+Sirve para menú del día a domicilio, almuerzos para empresas, comida saludable y planes semanales.
+
+Cuéntanos qué menú haces y agenda tu visita.
+
+Cocina oculta, apoyo visible.
+Escríbenos COCINA · WhatsApp 320 770 9238
+
 ## 2026-12-16 · Cocina para postres en Cali
 
 **Foto sugerida:** `marcas/cocinas-la-flora/assets/reales/modulo_cocina_frente.jpg` (cocina privada con nevera, mesones de acero y lavaplatos).
