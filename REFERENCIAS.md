@@ -2,7 +2,7 @@
 
 Léelo en cada corrida, junto con `GUIA.md`. Aquí van los aprendizajes de las cuentas que Carlos pidió estudiar y de la investigación en Instagram, TikTok y YouTube. De estas cuentas se toman **ideas, ganchos y formatos**, nunca fotos, videos, música ni textos.
 
-Última actualización: 20 dic 2026 (T4 Estrategia semanal, con Apify en Instagram y TikTok; ver sección 10). Anteriores: 17 dic y 3 dic (Radar), 29 nov (sección 9), 26 nov (Radar), 22 nov (sección 8), 15 nov (sección 7), 8 nov (sección 6) y 5 nov 2026. Las secciones 6 a 8 y las ideas 8 a 22 se recuperaron el 29 nov desde los respaldos del proyecto (no habían llegado al repositorio por fallas de push). Quien agregue un aprendizaje nuevo lo escribe aquí con fecha.
+Última actualización: 24 dic 2026 (Radar). Anteriores: 20 dic (T4, sección 10), 17 dic y 3 dic (Radar), 29 nov (sección 9), 26 nov (Radar), 22 nov (sección 8), 15 nov (sección 7), 8 nov (sección 6) y 5 nov 2026. Las secciones 6 a 8 y las ideas 8 a 22 se recuperaron el 29 nov desde los respaldos del proyecto (no habían llegado al repositorio por fallas de push). Quien agregue un aprendizaje nuevo lo escribe aquí con fecha.
 
 ## 1. Competidores directos
 
@@ -118,6 +118,12 @@ Nuevas (22 nov 2026):
 - [x] Idea 30 → ficha Idea (carrusel checklist).
 - [x] Idea 31 → ficha Idea (Reel motion con foto real desde el segundo 0).
 - [x] Idea 19 → ficha Idea (carrusel con Chef Andrés; el «por qué» lo confirma Carlos antes de producir).
+
+**Radar 24 dic 2026** (vidIQ, outliers IG y TikTok en español desde el 3 dic, 5 créditos):
+- [x] Nueva: «Te muestro la cuenta completa de tu cocina al mes» → transparencia de cifras oficiales (espacio + servicios). Ref.: @miguearan (IG, Cali, «El lado que nunca vemos, vender por Rappi puede salir muy caro…», 77,3 mil, 33,4x) → ficha Idea (Reel motion).
+- [x] Nueva: «¿Cuánto te cuesta de verdad cada plato?» → carrusel educativo con la fórmula del costo por plato, sin cifras inventadas. Ref.: @luisaargote (TikTok, 33,4 mil, 16,8x) → ficha Idea (carrusel).
+- [x] Ideas 12 y 27 reforzadas: producción en volumen con número + tiempo en el segundo 0. Ref.: @empanadas.vallunas (IG, «Así hacemos 980 AREPAS DE HUEVO en menos de 8 horas con una sola persona», 406,9 mil, 178,4x) y @soy_jorge_reina (IG, «Acompáñame a trabajar un domingo», 1,3 M, 6,6x) → ficha Idea (requiere video real).
+- Señal: «ME DIJERON» en el segundo 0 sigue rindiendo (@guanajuato_restaurante, TikTok, 43,5 mil, 37,9x). @deliarepasexpress (TikTok, 135,9 mil) abre escribiendo «$1.000.000» a mano: refuerza la idea 24 (precio en el segundo 0).
 
 Nuevas (29 nov 2026):
 
