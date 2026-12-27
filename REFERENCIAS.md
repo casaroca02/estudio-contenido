@@ -2,9 +2,11 @@
 
 Léelo en cada corrida, junto con `GUIA.md`. Aquí van los aprendizajes de las cuentas que Carlos pidió estudiar y de la investigación en Instagram, TikTok y YouTube. De estas cuentas se toman **ideas, ganchos y formatos**, nunca fotos, videos, música ni textos.
 
-Última actualización: 24 dic 2026 (Radar). Anteriores: 20 dic (T4, sección 10), 17 dic y 3 dic (Radar), 29 nov (sección 9), 26 nov (Radar), 22 nov (sección 8), 15 nov (sección 7), 8 nov (sección 6) y 5 nov 2026. Las secciones 6 a 8 y las ideas 8 a 22 se recuperaron el 29 nov desde los respaldos del proyecto (no habían llegado al repositorio por fallas de push). Quien agregue un aprendizaje nuevo lo escribe aquí con fecha.
+Última actualización: 27 dic 2026 (T4, sección 11). Anteriores: 24 dic (Radar), 20 dic (T4, sección 10), 17 dic y 3 dic (Radar), 29 nov (sección 9), 26 nov (Radar), 22 nov (sección 8), 15 nov (sección 7), 8 nov (sección 6) y 5 nov 2026. Las secciones 6 a 8 y las ideas 8 a 22 se recuperaron el 29 nov desde los respaldos del proyecto (no habían llegado al repositorio por fallas de push). Quien agregue un aprendizaje nuevo lo escribe aquí con fecha.
 
 ## 1. Competidores directos
+
+**Revisión 27 dic 2026:** ninguno volvió a publicar. @cocinasdelrio sigue con último post el 29 jun 2026 (981 reproducciones; el resto, 216–308), el arriendo solo en el caption y sin precio. @cocinasocultas sigue en oct 2023. Sin cambios de oferta ni de precio. Además, @cocinasiete (referencia y vecino en La Flora) no publica desde el 16 dic.
 
 **Revisión 20 dic 2026:** ninguno volvió a publicar. @cocinasdelrio sigue con último post el 28 jun 2026 (976 reproducciones; el resto, 215–308), el arriendo solo en el caption y sin precio: casi 6 meses inactivo. @cocinasocultas sigue en oct 2023. Sin cambios de oferta ni de precio.
 
@@ -141,6 +143,12 @@ Nuevas (20 dic 2026):
 31. [x] **«No sabía que en La Flora arriendan cocinas»** → descubrimiento en voz de vecino, con foto real desde el segundo 0. Ref.: @cocinasiete, «¿Cómo no sabía que también hacían CENAS NAVIDEÑAS?» (6 mil) y @maikyndiaz1 en TikTok, «El mejor descubrimiento que he hecho este año» (113,4 mil, 2.708 guardados).
 32. **«Día 1 de tu marca de domicilios»** → guía para enero: menú corto, empaque, cocina, primer pedido. Une la ficha Idea «Día 1 en tu cocina oculta». Ref.: @colombiaentuplato en TikTok, «Día 1, vendiendo bowls en Cali hasta que…» (400,2 mil, 6.907 guardados) y @postaempanadas.mx, «Día 8 abriendo mi dark kitchen» (125,6 mil).
 
+Nuevas (27 dic 2026):
+
+33. **«¿Por qué mostramos el precio y las fotos reales?»** → Chef Andrés responde la duda «¿no les da miedo mostrar todo?» con transparencia: fotos reales del módulo, desde $1,3 M, contrato desde 6 meses. Pregunta formulada por nosotros, no presentada como comentario real. Ref.: @tiberioo.co (IG, «¿Usted sí es bobo o qué? ¿Por qué muestra cómo hace su producto?…», 188,3 mil, 4,8x su mediana): objeción en texto en el segundo 0 y defensa con el proceso a la vista. **Ficha CLF-025 (2 ene).**
+34. **«¿Vas a vender postres en vaso en enero?»** → filtro para reposteras que arrancan el año: foto de stock de postres en vaso y luego la cocina industrial como el lugar para producir en cantidad. Ref.: @cakeacademy.oficial (IG, «Los pasteles en vaso son una excelente idea para emprender…», 557,4 mil, 16,5x) y @dulcesmaggy (TikTok, «Receta Tres leches para emprender», 176,5 mil). **Ficha CLF-023 (29 dic).**
+35. **Momento del día + giro:** «Así amaneció la cocina de la casa el 1 de enero… y el 2 llegan los pedidos» → humor de fecha con foto de comida (no cocina de casa) y giro a la cocina privada. Ref.: @danielbrisket, «Esto pasa después de una noche de pólvora» (26,8 mil, 96 comentarios, 25 dic). Usar en la próxima fecha cultural fuerte.
+
 ## 6. Semana del 8 nov 2026 (T4)
 
 | Cuenta | Lo mejor de los últimos 10 | Nota |
@@ -220,6 +228,28 @@ Nuevas (20 dic 2026):
 **vidIQ:** 0 créditos hasta el 24 dic; sin búsqueda de outliers esta semana.
 
 **Nuestras métricas (Metricool, 20 dic):** sin publicaciones del 7 al 20 dic. Última semana activa (30 nov–6 dic): CLF-007 80 vistas, CLF-011 77, CLF-P04 75, CLF-C10 69, CLF-C11 68, CLF-006 67, CLF-005 16, CLF-016 12; 0 guardados y 0 envíos en todas. Casi todo es TikTok (66–78 por pieza); Instagram da de 1 a 4 vistas por pieza. Seguidores: 2 en Instagram y 0 en TikTok. **Lectura:** con 12 a 80 vistas por pieza no hay muestra para decir qué gancho gana; la diferencia entre formatos es ruido. Lo que frena es la distribución (no hay audiencia inicial) y, desde el 7 dic, la falta de publicaciones. Corrige la lectura de la sección 9: los Reels con precio o pregunta directa (CLF-007, CLF-011, CLF-006) rindieron igual que los carruseles; los dos más bajos fueron CLF-005 y CLF-016.
+
+## 11. Semana del 27 dic 2026 (T4)
+
+Últimos 10 posts por cuenta (Apify, 27 dic). Reproducciones = videoPlayCount. Lectura hecha sobre los textos de las publicaciones, no sobre los videos.
+
+| Cuenta | Semana del 21 al 27 dic | Nota |
+|---|---|---|
+| @encubiertos1 | Costillas «que conquistan desde el primer mordisco» 34.044 (26 dic) · «La cocina escondida que está conquistando los antojos» 4.639 · fiestas 4.671 | Su mejor video desde «Hasta la policía». Producto en primer plano con un adjetivo sensorial: esta vez el producto solo sí rindió. Publica cada 2–3 días. |
+| @cocinasiete | Sin publicaciones desde el 16 dic («¿Cómo no sabía que también hacían CENAS NAVIDEÑAS?» ya suma 7.071) | 11 días sin publicar en plena temporada. |
+| @danielcocinaoculta (danielbrisket) | «Esto pasa después de una noche de pólvora» 26.822 (96 comentarios, 25 dic) · «65 kilos de carne» 11.768 (24 dic) · «Llevo un mes viviendo de las redes sociales» 7.495 (45 comentarios) | Publicó 7 videos en 5 días. La fecha cultural (pólvora del 24) y el número de volumen son lo que más rinde. |
+| @mrmagoo_cocinaoculta | Sin publicaciones nuevas en el feed desde el 4 nov | Cuenta quieta. |
+
+**Los 3 ganchos de la semana:**
+1. [«Esto pasa después de una noche de pólvora»](https://www.instagram.com/p/DhY8cvKM_li/) (@danielbrisket, 26,8 mil, 96 comentarios): engancha con lo que todos vivieron esa noche y luego muestra el producto. Para nosotros: fechas como el 31 dic y el 1 ene sirven de gancho si se giran a la cocina (idea 35).
+2. [Costillas «desde el primer mordisco»](https://www.instagram.com/p/Dhaw_PbREsa/) (@encubiertos1, 34 mil): primer plano apetitoso desde el cuadro 1. Confirma que la imagen del segundo 0 debe ser la más fuerte (foto real luminosa o comida nítida), no un titular sobre fondo plano.
+3. [«65 kilos de carne»](https://www.instagram.com/p/DhT_4F5s3J0/) (@danielbrisket, 11,8 mil): cantidad concreta en el gancho. Refuerza el patrón 1 (el número en el gancho) y las ideas 12 y 27 (volumen real; requieren video).
+
+**vidIQ (outliers IG y TikTok en español desde el 10 dic, 5 créditos; quedan 140):** domina el contenido «para emprender» de repostería y producción en volumen: @cakeacademy.oficial, pasteles en vaso para emprender (557,4 mil, 16,5x); @sliftasty, «¿Cómo hice mi caja térmica?» (543 mil, 14,2x); @empanadas.vallunas, Cali, «980 AREPAS DE HUEVO en menos de 8 horas» (406,9 mil, 178,4x); @tiberioo.co, objeción «¿por qué muestra cómo lo hace?» (188,3 mil, 4,8x); @luisaargote, «CUÁNTO TE CUESTA DE VERDAD CADA PLATO» (33,4 mil, 16,8x; ya en Radar 24 dic). Patrón: el público que quiere emprender con comida guarda tutoriales de producción; el gancho nombra el producto y la intención («para emprender»).
+
+**TikTok:** sin búsqueda esta semana (cada dos semanas). Próxima: 3 ene, con «cocina oculta», «dark kitchen» y «emprender con comida».
+
+**Nuestras métricas (Metricool, 21–27 dic):** TikTok: CLF-C12 101, CLF-021 76, CLF-C13 76, CLF-020 75, CLF-019 71, CLF-018 40; casi el 100 % llega por «Para ti». Instagram: 0 a 2 vistas por Reel. 0 guardados, 0 envíos y 0 conversaciones de WhatsApp registradas en todas. **Lectura:** volvimos a publicar todos los días, pero el piso de TikTok sigue en ~75 vistas sin importar el formato; el único que lo pasó fue el carrusel dramatizado del gas (CLF-C12, 101). Con esta muestra no hay ganador claro: el freno sigue siendo la distribución y, en Instagram, la falta de seguidores. Repetir: problema concreto en el segundo 0 (gas, espacio, pedido grande) y precio visible.
 
 ## 5. Lo que no se copia
 
