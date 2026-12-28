@@ -2,7 +2,7 @@
 
 Léelo en cada corrida, junto con `GUIA.md`. Aquí van los aprendizajes de las cuentas que Carlos pidió estudiar y de la investigación en Instagram, TikTok y YouTube. De estas cuentas se toman **ideas, ganchos y formatos**, nunca fotos, videos, música ni textos.
 
-Última actualización: 27 dic 2026 (T4, sección 11). Anteriores: 24 dic (Radar), 20 dic (T4, sección 10), 17 dic y 3 dic (Radar), 29 nov (sección 9), 26 nov (Radar), 22 nov (sección 8), 15 nov (sección 7), 8 nov (sección 6) y 5 nov 2026. Las secciones 6 a 8 y las ideas 8 a 22 se recuperaron el 29 nov desde los respaldos del proyecto (no habían llegado al repositorio por fallas de push). Quien agregue un aprendizaje nuevo lo escribe aquí con fecha.
+Última actualización: 28 dic 2026 (Radar). Anteriores: 27 dic (T4, sección 11), 24 dic (Radar), 20 dic (T4, sección 10), 17 dic y 3 dic (Radar), 29 nov (sección 9), 26 nov (Radar), 22 nov (sección 8), 15 nov (sección 7), 8 nov (sección 6) y 5 nov 2026. Las secciones 6 a 8 y las ideas 8 a 22 se recuperaron el 29 nov desde los respaldos del proyecto (no habían llegado al repositorio por fallas de push). Quien agregue un aprendizaje nuevo lo escribe aquí con fecha.
 
 ## 1. Competidores directos
 
@@ -127,6 +127,12 @@ Nuevas (22 nov 2026):
 - [x] Ideas 12 y 27 reforzadas: producción en volumen con número + tiempo en el segundo 0. Ref.: @empanadas.vallunas (IG, «Así hacemos 980 AREPAS DE HUEVO en menos de 8 horas con una sola persona», 406,9 mil, 178,4x) y @soy_jorge_reina (IG, «Acompáñame a trabajar un domingo», 1,3 M, 6,6x) → ficha Idea (requiere video real).
 - Señal: «ME DIJERON» en el segundo 0 sigue rindiendo (@guanajuato_restaurante, TikTok, 43,5 mil, 37,9x). @deliarepasexpress (TikTok, 135,9 mil) abre escribiendo «$1.000.000» a mano: refuerza la idea 24 (precio en el segundo 0).
 
+**Radar 28 dic 2026** (vidIQ, outliers IG y TikTok en español desde el 14 dic, 5 créditos; quedan 130):
+- [x] Idea 35 → ficha Idea (Reel motion para el 1 o 2 de enero).
+- [x] Nueva: «Cocinas privadas en el norte de Cali desde $1,3 M: así llegas» → lugar + precio en el gancho y luego cómo llegar. Ref.: @wokdelmar (TikTok, «Mariscos en Bogotá desde 15 mil», 559,6 mil, 6,1x) y @harlyroch (IG, bodega + cómo llegar paso a paso, 299,6 mil, 4,1x) → ficha Idea (Reel motion; la dirección exacta solo si Carlos la aprueba).
+- [x] Ideas 12 y 27 reforzadas: «Acompáñame a trabajar un domingo en mi emprendimiento» (@soy_jorge_reina, IG, 1,3 M, 6,7x, 7,9 mil seguidores) y cena navideña para vender en cantidad (@cayoyo06, IG, 267 mil, 2,4x) → ficha Idea (requiere video real y autorización de un inquilino).
+- Señal: @bynatinatss (IG, Cali, 70 mil, 12,8x) con un descubrimiento local en POV y reguetón: el formato «¿Esto en Cali??» sigue rindiendo (idea 31).
+
 Nuevas (29 nov 2026):
 
 23. [x] **«Nos cortaron el gas con 100 pedidos pendientes»** (anécdota dramatizada con personajes) → la emprendedora cuenta el susto en su casa; Chef Andrés responde con la cocina privada y «2 o más puntos de gas, agua y electricidad: nos ajustamos a tu necesidad». No prometer que el servicio nunca falla. Ref.: @encubiertos1, «Cuando crees que ya nada puede salir mal… ¡te cortan el gas con 100 pedidos pendientes!» (10,9 mil).
@@ -147,7 +153,7 @@ Nuevas (27 dic 2026):
 
 33. **«¿Por qué mostramos el precio y las fotos reales?»** → Chef Andrés responde la duda «¿no les da miedo mostrar todo?» con transparencia: fotos reales del módulo, desde $1,3 M, contrato desde 6 meses. Pregunta formulada por nosotros, no presentada como comentario real. Ref.: @tiberioo.co (IG, «¿Usted sí es bobo o qué? ¿Por qué muestra cómo hace su producto?…», 188,3 mil, 4,8x su mediana): objeción en texto en el segundo 0 y defensa con el proceso a la vista. **Ficha CLF-025 (2 ene).**
 34. **«¿Vas a vender postres en vaso en enero?»** → filtro para reposteras que arrancan el año: foto de stock de postres en vaso y luego la cocina industrial como el lugar para producir en cantidad. Ref.: @cakeacademy.oficial (IG, «Los pasteles en vaso son una excelente idea para emprender…», 557,4 mil, 16,5x) y @dulcesmaggy (TikTok, «Receta Tres leches para emprender», 176,5 mil). **Ficha CLF-023 (29 dic).**
-35. **Momento del día + giro:** «Así amaneció la cocina de la casa el 1 de enero… y el 2 llegan los pedidos» → humor de fecha con foto de comida (no cocina de casa) y giro a la cocina privada. Ref.: @danielbrisket, «Esto pasa después de una noche de pólvora» (26,8 mil, 96 comentarios, 25 dic). Usar en la próxima fecha cultural fuerte.
+35. [x] **Momento del día + giro:** «Así amaneció la cocina de la casa el 1 de enero… y el 2 llegan los pedidos» → humor de fecha con foto de comida (no cocina de casa) y giro a la cocina privada. Ref.: @danielbrisket, «Esto pasa después de una noche de pólvora» (26,8 mil, 96 comentarios, 25 dic). Usar en la próxima fecha cultural fuerte. **Ficha Idea (Radar 28 dic).**
 
 ## 6. Semana del 8 nov 2026 (T4)
 
