@@ -2,6 +2,29 @@
 
 La más reciente va arriba. Carlos la copia y pega en el Perfil de Empresa (tipo «Novedad»), con la foto sugerida y el botón «Más información» hacia el enlace indicado.
 
+## 2026-12-30 · Cocina para catering y eventos en Cali
+
+**Foto sugerida:** `marcas/cocinas-la-flora/assets/reales/modulo_vacio_equipado.jpg` (cocina privada con mesones de acero, lista para producir).
+**Botón:** Más información → https://cocinaslaflora.com/cocina-para-catering-cali/
+
+¿Haces catering o eventos y la cocina de tu casa ya no da?
+
+Si cocinas todo el día anterior porque los fogones no alcanzan, y las bandejas y el menaje viven en tu sala, tu propuesta ya funciona. Lo que te frena es el espacio.
+
+En Cocinas La Flora, en el norte de Cali (La Flora, Chipichape), arriendas una cocina para producir tus eventos con orden:
+• 100 % privada. No compartes fogones, nevera ni horarios.
+• Desde $1.300.000 al mes, solo el espacio. Servicios aparte: unos $350.000 al mes en promedio.
+• 2 o más puntos de gas, agua y electricidad: nos ajustamos a tu necesidad.
+• Con tus equipos, con los nuestros o con opción de compra.
+• Contrato desde 6 meses, con arranque rápido y poco papeleo.
+
+Sirve para matrimonios y celebraciones, comida para empresas, pasabocas, mesas de postres y pedidos por encargo.
+
+Cuéntanos qué eventos haces y agenda tu visita.
+
+Cocina oculta, apoyo visible.
+Escríbenos COCINA · WhatsApp 320 770 9238
+
 ## 2026-12-23 · Cocina para almuerzos en Cali
 
 **Foto sugerida:** `marcas/cocinas-la-flora/assets/reales/modulo_cocina_puerta.jpg` (cocina privada con puerta propia, campana y mesones de acero).

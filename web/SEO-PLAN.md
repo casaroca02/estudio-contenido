@@ -36,7 +36,8 @@ Ser el primer resultado en Google (orgánico y Google Maps) en Cali para las bú
 - [x] 9 dic: crear /cocina-industrial-arriendo-cali/ (enlace desde las preguntas de la principal).
 - [x] 16 dic: crear /cocina-para-postres-cali/ (enlace desde las preguntas de la principal).
 - [x] 23 dic: crear /cocina-para-almuerzos-cali/ (enlace desde las preguntas de la principal).
-- [ ] Páginas por nicho que faltan (una por semana): catering y eventos, marcas virtuales.
+- [x] 30 dic: crear /cocina-para-catering-cali/ (enlace desde las preguntas de la principal).
+- [ ] Páginas por nicho que faltan (una por semana): marcas virtuales.
 - [ ] Mejorar el schema LocalBusiness (geo, horario 8:00–22:00, areaServed Cali y Yumbo) cuando Carlos autorice la dirección.
 - [ ] Optimizar peso de videos e imágenes (Core Web Vitals).
 - [ ] Acortar el título (hoy 74 caracteres, máx. 60) y la meta descripción (hoy 210, máx. 155) de la página principal. Es solo metadato, sin cambio visible.
