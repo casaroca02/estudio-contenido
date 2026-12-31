@@ -2,7 +2,7 @@
 
 Léelo en cada corrida, junto con `GUIA.md`. Aquí van los aprendizajes de las cuentas que Carlos pidió estudiar y de la investigación en Instagram, TikTok y YouTube. De estas cuentas se toman **ideas, ganchos y formatos**, nunca fotos, videos, música ni textos.
 
-Última actualización: 28 dic 2026 (Radar). Anteriores: 27 dic (T4, sección 11), 24 dic (Radar), 20 dic (T4, sección 10), 17 dic y 3 dic (Radar), 29 nov (sección 9), 26 nov (Radar), 22 nov (sección 8), 15 nov (sección 7), 8 nov (sección 6) y 5 nov 2026. Las secciones 6 a 8 y las ideas 8 a 22 se recuperaron el 29 nov desde los respaldos del proyecto (no habían llegado al repositorio por fallas de push). Quien agregue un aprendizaje nuevo lo escribe aquí con fecha.
+Última actualización: 31 dic 2026 (Radar). Anteriores: 28 dic (Radar), 27 dic (T4, sección 11), 24 dic (Radar), 20 dic (T4, sección 10), 17 dic y 3 dic (Radar), 29 nov (sección 9), 26 nov (Radar), 22 nov (sección 8), 15 nov (sección 7), 8 nov (sección 6) y 5 nov 2026. Las secciones 6 a 8 y las ideas 8 a 22 se recuperaron el 29 nov desde los respaldos del proyecto (no habían llegado al repositorio por fallas de push). Quien agregue un aprendizaje nuevo lo escribe aquí con fecha.
 
 ## 1. Competidores directos
 
@@ -132,6 +132,12 @@ Nuevas (22 nov 2026):
 - [x] Nueva: «Cocinas privadas en el norte de Cali desde $1,3 M: así llegas» → lugar + precio en el gancho y luego cómo llegar. Ref.: @wokdelmar (TikTok, «Mariscos en Bogotá desde 15 mil», 559,6 mil, 6,1x) y @harlyroch (IG, bodega + cómo llegar paso a paso, 299,6 mil, 4,1x) → ficha Idea (Reel motion; la dirección exacta solo si Carlos la aprueba).
 - [x] Ideas 12 y 27 reforzadas: «Acompáñame a trabajar un domingo en mi emprendimiento» (@soy_jorge_reina, IG, 1,3 M, 6,7x, 7,9 mil seguidores) y cena navideña para vender en cantidad (@cayoyo06, IG, 267 mil, 2,4x) → ficha Idea (requiere video real y autorización de un inquilino).
 - Señal: @bynatinatss (IG, Cali, 70 mil, 12,8x) con un descubrimiento local en POV y reguetón: el formato «¿Esto en Cali??» sigue rindiendo (idea 31).
+
+**Radar 31 dic 2026** (Apify, búsqueda en TikTok: «cocina oculta», «emprender con comida», «domicilios Cali»; vidIQ en 0 créditos hasta el 24 ene porque el 30 dic se gastaron en búsquedas de YouTube, así que no hay múltiplos sobre la mediana):
+- [x] Nueva: «¿Vas a abrir restaurante en 2027? Antes mira esto» → respuesta honesta local vs. cocina oculta para la primera semana de enero. Ref.: @tuttinavarro («Si usted tiene planteado abrir restaurante este año, replantee mejor», 60,2 mil, 131 comentarios). Refuerza la idea 16 → ficha Idea (Reel motion).
+- [x] Nueva: «No es que no queramos decirte dónde estamos… somos cocina oculta» → le hablamos al emprendedor: así se ve la cocina detrás de una marca de domicilios. Ref.: @oneofoneburgers (Cali, 13,4 mil seguidores: 230,8 mil y 4.991 guardados; «Hay una cocina oculta en Cali de la que TODO el mundo está hablando», 177,5 mil) → ficha Idea (Reel capas).
+- [x] Nueva: «Tu segunda marca no necesita otro local» → marca virtual para el restaurante que quiere expandirse. Ref.: @maxhigg.2_sin_filtro (marcas virtuales desde un solo espacio industrial, 5,5 mil y 81 guardados en 1 día) y @dimorsorulo (Medellín, «¿Por qué no tenemos un restaurante?», 17,4 mil, 32 comentarios) → ficha Idea (carrusel).
+- Señal: @encubiertoscali «Nos tocó esconder el local» ya suma 3,2 M y 21,6 mil guardados; en Cali, las marcas de domicilio que se presentan como «cocina oculta» con precio visible («desde $22.000») son las que más se guardan.
 
 Nuevas (29 nov 2026):
 
